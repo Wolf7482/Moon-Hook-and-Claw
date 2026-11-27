@@ -519,3 +519,31 @@ footer a:hover {
     font-size: 14px;
     outline: none;
 }
+
+.fb-comment-form {
+    flex-wrap: wrap;
+}
+.fb-comment-form input.fb-comment-name-input {
+    flex: 0 0 140px;
+    border: none;
+    background: #f0f2f5;
+    border-radius: 20px;
+    padding: 9px 14px;
+    font-size: 14px;
+    outline: none;
+}
+.fb-comment-form input.fb-comment-text-input {
+    flex: 1;
+    min-width: 180px;
+    border: none;
+    background: #f0f2f5;
+    border-radius: 20px;
+    padding: 9px 14px;
+    font-size: 14px;
+    outline: none;
+}
+
+.about-box-compact {
+    min-height: 0;
+    max-width: 680px;
+}

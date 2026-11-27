@@ -2,7 +2,8 @@
 layout: default
 title: Whispering Curios
 ---
-<div class="about-box">
+<section class="hero">
+<div class="about-box about-box-compact">
     <h1>Whispering Curios<sup>™</sup></h1>
     <div class="about-content">
         <p>
@@ -11,6 +12,7 @@ title: Whispering Curios
         </p>
     </div>
 </div>
+</section>
 
 {% for post in site.posts %}
 <article class="fb-post">
@@ -32,7 +34,8 @@ title: Whispering Curios
     <div class="fb-comments" data-post="{{ site.baseurl }}{{ post.url }}"></div>
     <form class="fb-comment-form" data-post="{{ site.baseurl }}{{ post.url }}" data-avatar="{{ site.baseurl }}/help-avatar.jpeg">
         <img class="fb-avatar fb-avatar-small" src="{{ site.baseurl }}/help-avatar.jpeg" alt="">
-        <input type="text" placeholder="Write a comment..." aria-label="Write a comment">
+        <input type="text" class="fb-comment-name-input" placeholder="Your name..." aria-label="Your name" maxlength="50">
+        <input type="text" class="fb-comment-text-input" placeholder="Write a comment..." aria-label="Write a comment" maxlength="1000">
     </form>
 </article>
 {% endfor %}
