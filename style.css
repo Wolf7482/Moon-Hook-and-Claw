@@ -455,10 +455,11 @@ footer a:hover {
     line-height: 1.6;
 }
 .fb-post-body img {
-    width: 100%;
+    width: auto;
+    max-width: 100%;
     border-radius: 8px;
     display: block;
-    margin: 10px 0;
+    margin: 10px auto;
 }
 .fb-post-body a {
     color: #8B5CF6;
