@@ -20,6 +20,7 @@ layout: default
     <div class="fb-comments" data-post="{{ site.baseurl }}{{ page.url }}"></div>
     <form class="fb-comment-form" data-post="{{ site.baseurl }}{{ page.url }}" data-avatar="{{ site.baseurl }}/help-avatar.jpeg">
         <img class="fb-avatar fb-avatar-small" src="{{ site.baseurl }}/help-avatar.jpeg" alt="">
-        <input type="text" placeholder="Write a comment..." aria-label="Write a comment">
+        <input type="text" class="fb-comment-name-input" placeholder="Your name..." aria-label="Your name" maxlength="50">
+        <input type="text" class="fb-comment-text-input" placeholder="Write a comment..." aria-label="Write a comment" maxlength="1000">
     </form>
 </article>
