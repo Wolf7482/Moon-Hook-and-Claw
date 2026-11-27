@@ -547,3 +547,24 @@ footer a:hover {
     min-height: 0;
     max-width: 680px;
 }
+
+.fb-post {
+    box-sizing: border-box;
+}
+.about-box-compact {
+    width: 92%;
+    box-sizing: border-box;
+}
+.fb-comment-post {
+    border: none;
+    background: #8B5CF6;
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.fb-comment-post:hover {
+    background: #7A4DE8;
+}

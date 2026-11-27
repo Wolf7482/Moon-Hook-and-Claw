@@ -83,6 +83,15 @@
             });
         });
         if (form) {
+            [nameInput, textInput].forEach(function (inp) {
+                if (!inp) return;
+                inp.addEventListener('keydown', function (ev) {
+                    if (ev.key === 'Enter') {
+                        ev.preventDefault();
+                        form.requestSubmit();
+                    }
+                });
+            });
             form.addEventListener('submit', function (ev) {
                 ev.preventDefault();
                 var text = textInput ? textInput.value.trim() : '';
