@@ -1,1 +1,39 @@
-<p>This is the blog page where I will share folklore of the items i make and company updates</p><script src="help-desk.js"></script>
+---
+layout: default
+title: Whispering Curios
+---
+<div class="about-box">
+    <h1>Whispering Curios<sup>™</sup></h1>
+    <div class="about-content">
+        <p>
+            Tales, folklore, workshop updates, and curious happenings
+            from throughout the Enchanted Evergreens.
+        </p>
+    </div>
+</div>
+
+{% for post in site.posts %}
+<article class="fb-post">
+    <div class="fb-post-head">
+        <img class="fb-avatar" src="{{ site.baseurl }}/help-avatar.jpeg" alt="Moon, Hook, and Claw™">
+        <div class="fb-post-meta">
+            <div class="fb-post-name">Moon, Hook, and Claw™</div>
+            <div class="fb-post-date">{{ post.date | date: "%B %-d, %Y" }} · 🌐</div>
+        </div>
+    </div>
+    <h2 class="fb-post-title"><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
+    <div class="fb-post-body">
+        {{ post.content }}
+    </div>
+    <div class="fb-actions">
+        <button type="button" class="fb-like" data-post="{{ site.baseurl }}{{ post.url }}">👍 Like <span class="fb-like-count"></span></button>
+        <button type="button" class="fb-comment-btn" data-post="{{ site.baseurl }}{{ post.url }}">💬 Comment</button>
+        <button type="button" class="fb-share" data-post="{{ site.baseurl }}{{ post.url }}">↗️ Share</button>
+    </div>
+    <div class="fb-comments" data-post="{{ site.baseurl }}{{ post.url }}"></div>
+    <form class="fb-comment-form" data-post="{{ site.baseurl }}{{ post.url }}" data-avatar="{{ site.baseurl }}/help-avatar.jpeg">
+        <img class="fb-avatar fb-avatar-small" src="{{ site.baseurl }}/help-avatar.jpeg" alt="">
+        <input type="text" placeholder="Write a comment..." aria-label="Write a comment">
+    </form>
+</article>
+{% endfor %}
